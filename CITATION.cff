@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Se você usar este software, por favor cite-o conforme abaixo."
+authors:
+  - family-names: "Campos"
+    given-names: "Edgardo"
+title: "MatDoc - Análise de Dados Cinéticos"
+version: 1.0.0
+date-released: 2023-06-09
+url: "https://github.com/EdKK/MatDoc"
+repository-code: "https://github.com/EdKK/MatDoc"
+license: CC0-1.0
+keywords:
+  - análise cinética
+  - MATLAB
+  - doutorado
+  - UFMG
+  - CAE

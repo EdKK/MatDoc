@@ -1,0 +1,21 @@
+# MATLAB
+*.asv
+*.m~
+*.mex*
+*.mat
+slprj/
+*.autosave
+*.slxc
+
+# Resultados temporários
+results/temp/
+*.tmp
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
+*~
+
+# Cache
+*.cache
+__pycache__/
