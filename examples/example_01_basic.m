@@ -153,12 +153,19 @@ fprintf('=== Análise Espectral ===\n\n');
 N = length(y_filtered);
 Y = fft(y_filtered);
 P2 = abs(Y/N);
-P1 = P2(1:N/2+1);
-P1(2:end-1) = 2*P1(2:end-1);
+nPos = floor(N/2);
+P1 = P2(1:nPos+1);
+if mod(N, 2) == 0
+    % Para N par, a componente de Nyquist não deve ser duplicada.
+    P1(2:end-1) = 2*P1(2:end-1);
+else
+    % Para N ímpar, todas as frequências positivas têm par negativo.
+    P1(2:end) = 2*P1(2:end);
+end
 
 % Vetor de frequências
 Fs = 1/mean(diff(t));
-f = Fs*(0:(N/2))/N;
+f = Fs*(0:nPos)/N;
 
 % Encontra frequência dominante
 [~, idx_max] = max(P1(2:end));  % Ignora DC component
